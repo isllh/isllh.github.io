@@ -19,6 +19,27 @@ body {
   margin: 0;
 }
 
+#title {
+  margin-bottom: 0px;
+}
+
+.updated {
+  color: gray;
+  font-size: 15px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.updated p {
+  margin: 0px;
+  padding: 0px;
+}
+
+.coverimg {
+  margin-top: 50px;
+  margin-bottom: 0px;
+}
+
 /* unvisited link */
 a:link {
 color: rgb(119, 135, 218);}
