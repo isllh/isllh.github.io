@@ -1,1 +1,1 @@
-For documentation and collation.
+for documentation, collation, keeping track of thoughts
